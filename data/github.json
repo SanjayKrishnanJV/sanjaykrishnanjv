@@ -6,7 +6,7 @@
     "bio": null,
     "company": null,
     "location": "Bangalore",
-    "email": "sanjaykrishnanjv@gmail.com",
+    "email": null,
     "website": "https://www.sanjaykrishnanjv.com/",
     "twitter": null,
     "publicRepos": 4,
@@ -28,8 +28,8 @@
       "topics": [],
       "createdAt": "2026-03-06T11:32:19Z",
       "updatedAt": "2026-11-12T06:26:53Z",
-      "pushedAt": "2026-12-13T11:31:31Z",
-      "size": 1446,
+      "pushedAt": "2026-12-14T12:01:16Z",
+      "size": 1447,
       "openIssues": 1
     },
     {
@@ -151,5 +151,5 @@
       "longestStreak": 0
     }
   },
-  "lastUpdated": "2026-12-13T12:59:49.025Z"
+  "lastUpdated": "2026-12-14T12:03:46.525Z"
 }
